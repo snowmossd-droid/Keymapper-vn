@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Thân tay cầm (viên nang) -->
+    <path
+        android:fillColor="#122029"
+        android:strokeColor="#29E1D6"
+        android:strokeWidth="3"
+        android:pathData="M33,46 h24 a15,15 0 0 1 0,30 h-24 a15,15 0 0 1 0,-30 z"/>
+    <!-- Cần analog trái -->
+    <path
+        android:fillColor="#0B0F14"
+        android:strokeColor="#29E1D6"
+        android:strokeWidth="3"
+        android:pathData="M33,61 m-10,0 a10,10 0 1 1 20,0 a10,10 0 1 1 -20,0"/>
+    <path
+        android:fillColor="#29E1D6"
+        android:pathData="M33,61 m-3,0 a3,3 0 1 1 6,0 a3,3 0 1 1 -6,0"/>
+    <!-- Cụm 4 nút bên phải -->
+    <path android:fillColor="#29E1D6" android:fillAlpha="0.85"
+        android:pathData="M62,55 m-3.5,0 a3.5,3.5 0 1 1 7,0 a3.5,3.5 0 1 1 -7,0"/>
+    <path android:fillColor="#29E1D6" android:fillAlpha="0.6"
+        android:pathData="M69,61 m-3.5,0 a3.5,3.5 0 1 1 7,0 a3.5,3.5 0 1 1 -7,0"/>
+    <path android:fillColor="#29E1D6" android:fillAlpha="0.6"
+        android:pathData="M62,67 m-3.5,0 a3.5,3.5 0 1 1 7,0 a3.5,3.5 0 1 1 -7,0"/>
+    <path android:fillColor="#29E1D6" android:fillAlpha="0.85"
+        android:pathData="M55,61 m-3.5,0 a3.5,3.5 0 1 1 7,0 a3.5,3.5 0 1 1 -7,0"/>
+    <!-- Phím bàn phím (keycap) góc trên phải -->
+    <path
+        android:fillColor="#17232C"
+        android:strokeColor="#FFB454"
+        android:strokeWidth="3"
+        android:pathData="M65,14 h18 a7,7 0 0 1 7,7 v18 a7,7 0 0 1 -7,7 h-18 a7,7 0 0 1 -7,-7 v-18 a7,7 0 0 1 7,-7 z"/>
+    <!-- Chữ K trên keycap -->
+    <path
+        android:strokeColor="#FFB454"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M68,20 L68,40 M68,30 L82,20 M68,30 L82,40"/>
+</vector>

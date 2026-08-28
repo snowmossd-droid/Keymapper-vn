@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Keymapper VN</string>
+    <string name="accessibility_service_description">Cho phép Keymapper VN đọc phím bàn phím rời và mô phỏng chạm màn hình để chơi game.</string>
+</resources>
